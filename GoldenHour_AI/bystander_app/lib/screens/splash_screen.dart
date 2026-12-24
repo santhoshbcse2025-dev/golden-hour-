@@ -132,7 +132,16 @@ class _SplashScreenState extends State<SplashScreen>
                               ],
                             ),
                           ),
-                          const SizedBox(height: 18),
+                          const SizedBox(height: 16),
+                          ClipRRect(
+                            borderRadius: BorderRadius.circular(18),
+                            child: Image.asset(
+                              'assets/images/golden_hour_logo.png',
+                              height: 120,
+                              fit: BoxFit.contain,
+                            ),
+                          ),
+                          const SizedBox(height: 14),
                           Stack(
                             alignment: Alignment.center,
                             children: [

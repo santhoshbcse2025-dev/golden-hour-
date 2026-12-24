@@ -339,6 +339,10 @@ class _BystanderHomeScreenState extends State<BystanderHomeScreen>
                   onPressed: () => controller.text = 'http://127.0.0.1:8010',
                 ),
                 ActionChip(
+                  label: const Text('Wi-Fi (172.16.3.127)'),
+                  onPressed: () => controller.text = 'http://172.16.3.127:8010',
+                ),
+                ActionChip(
                   label: const Text('Emulator (10.0.2.2)'),
                   onPressed: () => controller.text = 'http://10.0.2.2:8010',
                 ),
@@ -548,25 +552,12 @@ class _BystanderHomeScreenState extends State<BystanderHomeScreen>
                 Row(
                   mainAxisSize: MainAxisSize.min,
                   children: [
-                    Container(
-                      padding: const EdgeInsets.all(9),
-                      decoration: BoxDecoration(
-                        gradient: const LinearGradient(
-                          colors: [_coral, Color(0xFFB45309)],
-                        ),
-                        borderRadius: BorderRadius.circular(12),
-                        boxShadow: [
-                          BoxShadow(
-                            color: _coral.withValues(alpha: 0.28),
-                            blurRadius: 12,
-                            offset: const Offset(0, 4),
-                          ),
-                        ],
-                      ),
-                      child: const Icon(
-                        Icons.emergency_rounded,
-                        color: Colors.white,
-                        size: 20,
+                    ClipRRect(
+                      borderRadius: BorderRadius.circular(10),
+                      child: Image.asset(
+                        'assets/images/golden_hour_logo.png',
+                        height: 42,
+                        fit: BoxFit.contain,
                       ),
                     ),
                     const SizedBox(width: 12),

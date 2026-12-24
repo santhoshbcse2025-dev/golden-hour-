@@ -156,21 +156,16 @@ export default function App() {
                 <ArrowLeft size={14} /> Home
               </button>
             )}
-            <div
+            <img
+              src="/golden_hour_logo.png"
+              alt="Golden Hour AI Health"
               style={{
-                width: 40,
-                height: 40,
-                borderRadius: 12,
-                background: 'linear-gradient(135deg, #7c3aed, #f59e0b)',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                color: '#fff',
-                boxShadow: '0 8px 18px rgba(124,58,237,0.28)',
+                height: 44,
+                width: 'auto',
+                borderRadius: 10,
+                boxShadow: '0 6px 14px rgba(217, 119, 6, 0.18)',
               }}
-            >
-              <Sparkles size={20} />
-            </div>
+            />
             <div>
               <div className="display-font" style={{ fontSize: 20, fontWeight: 700, letterSpacing: '-0.4px' }}>
                 Golden<span style={{ color: '#d97706' }}>Hour</span>{' '}

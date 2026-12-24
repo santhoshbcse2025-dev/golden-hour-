@@ -18,8 +18,8 @@ class ApiConfig {
       return _envBaseUrl;
     }
     if (!kIsWeb && defaultTargetPlatform == TargetPlatform.android) {
-      // Android emulator maps 10.0.2.2 to host localhost; physical devices use adb reverse or LAN IP.
-      return 'http://10.0.2.2:8010';
+      // Default to 127.0.0.1 for USB adb reverse; emulators can switch to 10.0.2.2 in Server Settings.
+      return 'http://127.0.0.1:8010';
     }
     return 'http://localhost:8010';
   }

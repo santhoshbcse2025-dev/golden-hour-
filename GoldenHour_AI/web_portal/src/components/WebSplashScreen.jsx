@@ -53,31 +53,17 @@ export default function WebSplashScreen({ onComplete }) {
           <Sparkles size={14} /> GOLDEN HOUR AI • COMMAND NETWORK
         </div>
 
-        <div style={{ position: 'relative', width: 112, height: 112, margin: '0 auto 24px' }}>
-          <div
-            className="gold-sonar"
+        <div style={{ margin: '0 auto 20px' }}>
+          <img
+            src="/golden_hour_logo.png"
+            alt="Golden Hour AI Health"
             style={{
-              position: 'absolute',
-              inset: -12,
-              borderRadius: '50%',
-              border: '2px solid rgba(245, 158, 11, 0.45)',
+              width: 240,
+              height: 'auto',
+              borderRadius: 18,
+              boxShadow: '0 14px 32px rgba(217, 119, 6, 0.22)',
             }}
           />
-          <div
-            style={{
-              width: 112,
-              height: 112,
-              borderRadius: '50%',
-              background: 'linear-gradient(135deg, #f59e0b, #d97706)',
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-              color: '#ffffff',
-              boxShadow: '0 16px 36px rgba(217, 119, 6, 0.35)',
-            }}
-          >
-            <ShieldAlert size={48} />
-          </div>
         </div>
 
         <h1
