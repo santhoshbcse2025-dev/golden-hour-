@@ -269,11 +269,6 @@ No dedicated vehicle hardware is required—the system runs on existing citizen 
 ## 7. Demo and Pitch Links
 
 - **GitHub Repository:** https://github.com/santhoshbcse2025-dev/golden-hour-
-- **Source Code Archive (Clean ZIP, no `.env`/secrets):** `GoldenHour_AI_Code_Repo.zip`
-- **Pitch / Presentation Deck (PDF):** `GoldenHour_AI_Presentation.pdf`
-- **Speaker Talking Script (PDF):** `GoldenHour_AI_Talking_Script.pdf`
-- **Idea Description (Short PDF):** `GoldenHour_AI_Idea_Description.pdf`
-- **Idea Submission Report (15-Page PDF, Times New Roman):** `GoldenHour_AI_Idea_Submission.pdf`
 - **Demonstration Video (Google Drive):** `[Paste Google Drive demo video link here — set access to "Anyone with the link can view"]`
 
 *(Screenshots / photos of the build can be added inside a `docs/screenshots/` folder and linked here.)*
@@ -282,11 +277,9 @@ No dedicated vehicle hardware is required—the system runs on existing citizen 
 
 ## 8. Team
 
-| Member (GitHub) | Role / What They Built                                                                                                    |
-| --------------- | ------------------------------------------------------------------------------------------------------------------------- |
-| santhosh        | Repository owner — `[Specify modules: e.g., Backend FastAPI, PostgreSQL, Flutter App, Web Portal, AI/TTS integration]` |
-| goventhan       | `[Add exact contribution / role]`                                                                                       |
-| jaiakash        | `[Add exact contribution / role]`                                                                                       |
-| tamilmaran      | `[Add exact contribution / role]`                                                                                       |
-
-*(Update the bracketed role descriptions above with your team's exact task breakdown before final submission.)*
+| Member | Role | Skills & Contributions |
+|---|---|---|
+| **Santhosh** ([`@santhoshbcse2025-dev`](https://github.com/santhoshbcse2025-dev)) | AI/ML and integration | 2nd year CSE, CIT Chennai; Gemini / Whisper integration; software development, competitive programming |
+| **Goventhan** | Backend and Render deployment | Python, FastAPI; REST API development; Render deployment, Git |
+| **Jaiakash** | Database management | PostgreSQL, SQL, schema design; SQLAlchemy models, data validation; live data sync, backup and recovery |
+| **Tamilmaran** | Frontend and testing | Flutter mobile app, React + Vite; Leaflet maps, Google Maps navigation; UI testing and bug fixing |
