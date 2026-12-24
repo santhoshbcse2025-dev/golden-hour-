@@ -1,4 +1,4 @@
-# GoldenHour AI — Project Documentation (README 2)
+# GoldenHour AI — Project Documentation
 
 > **AI-Powered Emergency Coordination Platform for Road Crash Victims**
 > Repository: https://github.com/santhoshbcse2025-dev/golden-hour-
@@ -191,11 +191,6 @@ C:\flutter\bin\flutter.bat run --no-pub --dart-define=API_BASE_URL=http://127.0.
 
 *(Android defaults to `http://127.0.0.1:8010` for `adb reverse`; tap the top-bar Server icon to switch to Wi-Fi LAN IP, Emulator `10.0.2.2:8010`, or your deployed Render URL.)*
 
-### Cloud Deployment (Render + Vercel)
-
-- **Backend (Render):** Blueprint at `GoldenHour_AI/render.yaml` (`rootDir: GoldenHour_AI/backend`, build `pip install -r requirements.txt`, start `uvicorn main:app --host 0.0.0.0 --port $PORT`, health check `/health`). Set `DATABASE_URL`, `GEMINI_API_KEY`, and `CORS_ORIGINS` in Render Environment Variables.
-- **Unified Web Portal (Vercel):** Set Root Directory to `GoldenHour_AI/web_portal` and env var `VITE_API_BASE_URL=https://<your-render-service>.onrender.com`.
-
 ---
 
 ## 5. Data or Components
@@ -270,8 +265,6 @@ No dedicated vehicle hardware is required—the system runs on existing citizen 
 
 - **GitHub Repository:** https://github.com/santhoshbcse2025-dev/golden-hour-
 - **Demonstration Video (Google Drive):** https://drive.google.com/file/d/1OC18-6KU_wTP8K_NAtCgmr5rX2mNLRKw/view?usp=drive_link
-
-*(Screenshots / photos of the build can be added inside a `docs/screenshots/` folder and linked here.)*
 
 ---
 
