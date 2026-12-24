@@ -269,7 +269,7 @@ No dedicated vehicle hardware is required—the system runs on existing citizen 
 ## 7. Demo and Pitch Links
 
 - **GitHub Repository:** https://github.com/santhoshbcse2025-dev/golden-hour-
-- **Demonstration Video (Google Drive):** `[Paste Google Drive demo video link here — set access to "Anyone with the link can view"]`
+- **Demonstration Video (Google Drive):** https://drive.google.com/file/d/1OC18-6KU_wTP8K_NAtCgmr5rX2mNLRKw/view?usp=drive_link
 
 *(Screenshots / photos of the build can be added inside a `docs/screenshots/` folder and linked here.)*
 
@@ -277,9 +277,9 @@ No dedicated vehicle hardware is required—the system runs on existing citizen 
 
 ## 8. Team
 
-| Member | Role | Skills & Contributions |
-|---|---|---|
-| **Santhosh** ([`@santhoshbcse2025-dev`](https://github.com/santhoshbcse2025-dev)) | AI/ML and integration | 2nd year CSE, CIT Chennai; Gemini / Whisper integration; software development, competitive programming |
-| **Goventhan** | Backend and Render deployment | Python, FastAPI; REST API development; Render deployment, Git |
-| **Jaiakash** | Database management | PostgreSQL, SQL, schema design; SQLAlchemy models, data validation; live data sync, backup and recovery |
-| **Tamilmaran** | Frontend and testing | Flutter mobile app, React + Vite; Leaflet maps, Google Maps navigation; UI testing and bug fixing |
+| Member                                                                                   | Role                          | Skills & Contributions                                                                                  |
+| ---------------------------------------------------------------------------------------- | ----------------------------- | ------------------------------------------------------------------------------------------------------- |
+| **Santhosh** ([`@santhoshbcse2025-dev`](https://github.com/santhoshbcse2025-dev)) | AI/ML and integration         | 2nd year CSE, CIT Chennai; Gemini / Whisper integration; software development, competitive programming  |
+| **Goventhan**                                                                      | Backend and Render deployment | Python, FastAPI; REST API development; Render deployment, Git                                           |
+| **Jaiakash**                                                                       | Database management           | PostgreSQL, SQL, schema design; SQLAlchemy models, data validation; live data sync, backup and recovery |
+| **Tamilmaran**                                                                     | Frontend and testing          | Flutter mobile app, React + Vite; Leaflet maps, Google Maps navigation; UI testing and bug fixing       |
